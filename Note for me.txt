@@ -1,0 +1,32 @@
+Need to Study Later
+
+Need to study Array , multi array and enhanced for loop little bit
+StringBuffer and StringBuilder
+Enum
+Enum Class
+Lambda expression
+
+
+Static
+If a variable is static that can be called using the object as well
+if a method is staic that doesnot need a object to call. we can call using class name
+if a class is staic that has to be a inner class and outclass should be used to create object
+
+Class A
+{
+
+static Class B
+{
+}
+
+}
+
+A obj = new A();
+A.B obj1 = obj.new B()
+
+
+Final Key Word
+
+Final variable - Can not change value
+Final method - Can not Override
+Final Class - Can not inherit
