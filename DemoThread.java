@@ -4,7 +4,7 @@ class A extends Thread{
     {
         int i = 1;
         while (i<=100){
-            System.out.println("Hello");
+            System.out.println("Hell");
             i++;
         }
         
